@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://spark-wm.github.io/">
+  <a href="https://sparkdiffusion-ar.github.io/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="sparkstream-logo-dark.svg">
       <img src="sparkstream-logo-light.svg" alt="SparkStream" width="380">
@@ -14,7 +14,7 @@
 
 SparkStream generates video and sound chunk by chunk, in 4 denoising steps per chunk, from a text prompt, the first frame and a camera trajectory. A single RTX 5090 generates 10 s of audio and video.
 
-- Project page: [spark-wm.github.io](https://spark-wm.github.io/)
-- Page source: [spark-wm/spark-wm.github.io](https://github.com/spark-wm/spark-wm.github.io)
+- Project page: [sparkdiffusion-ar.github.io](https://sparkdiffusion-ar.github.io/)
+- Page source: [sparkdiffusion-AR/sparkdiffusion-ar.github.io](https://github.com/sparkdiffusion-AR/sparkdiffusion-ar.github.io)
 
 The paper, code and model weights are not public yet.

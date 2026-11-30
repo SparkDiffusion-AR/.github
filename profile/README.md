@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://SparkDiffusion-AR.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="sparkstream-logo-dark.svg">
-      <img src="sparkstream-logo-light.svg" alt="SparkStream" width="380">
+      <source media="(prefers-color-scheme: dark)" srcset="sparkstreamer-logo-dark.svg">
+      <img src="sparkstreamer-logo-light.svg" alt="SparkStreamer" width="428">
     </picture>
   </a>
 </p>
@@ -12,7 +12,7 @@
   Peking University, Melon Group &nbsp;&nbsp;&nbsp; Alibaba Group
 </p>
 
-SparkStream generates video and sound chunk by chunk, in 4 denoising steps per chunk, from a text prompt, the first frame and a camera trajectory. A single RTX 5090 generates 10 s of audio and video.
+SparkStreamer generates video and sound chunk by chunk, in 4 denoising steps per chunk, from a text prompt, the first frame and a camera trajectory. A single RTX 5090 generates 10 s of audio and video.
 
 - Project page: [SparkDiffusion-AR.github.io](https://SparkDiffusion-AR.github.io/)
 - Page source: [SparkDiffusion-AR/SparkDiffusion-AR.github.io](https://github.com/SparkDiffusion-AR/SparkDiffusion-AR.github.io)
